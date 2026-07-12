@@ -6,6 +6,7 @@ A collection of data analytics and visualization projects built with Python, pan
 ![pandas](https://img.shields.io/badge/pandas-DataFrames-150458)
 ![NumPy](https://img.shields.io/badge/NumPy-Analysis-013243)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboards-red)
+![Altair](https://img.shields.io/badge/Altair-Visualization-4C78A8)
 
 ## 📌 About
 
@@ -19,14 +20,16 @@ Every project lives in its own folder with its own README, so this top-level fil
 |---|---|---|
 | [Expense Insight](./expense-insight) | Personal finance dashboard — auto-categorizes transactions, flags anomalies, tracks spending trends | pandas, NumPy, Streamlit |
 | [Weather Analysis](./weather-analysis) | Explore and compare climate data (temperature, rainfall, AQI) across Indian states | pandas, NumPy, Altair, Streamlit |
+| [F1 Stat Analyzer](./f1-stat-analyzer) | Race and season analytics — lap times, tire strategy, driver comparisons, and trend-based finishing position projections | pandas, NumPy, FastF1, Altair, Streamlit |
 | *More coming soon* | | |
 
 ## 🛠️ Common Stack
 
 - **pandas** — data cleaning, aggregation, transformation
-- **NumPy** — statistical analysis, anomaly detection
+- **NumPy** — statistical analysis, anomaly detection, trend-based projections
 - **Matplotlib / Altair** — custom visualizations
 - **Streamlit** — interactive dashboards
+- **Domain-specific APIs** — e.g. FastF1 for live/historical F1 telemetry data
 
 ## 🚀 Running a Project
 
@@ -48,6 +51,10 @@ data-analytics-projects/
 ├── weather-analysis/
 │   ├── app.py
 │   ├── data/
+│   └── README.md
+├── f1-stat-analyzer/
+│   ├── app.py
+│   ├── f1_cache/
 │   └── README.md
 └── README.md          ← you are here
 ```
